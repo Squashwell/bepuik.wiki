@@ -5,3 +5,5 @@ Note that there are two branches in this repo:
 * master (official blender git repo)
 * bepuik (the bepuik feature branch)
 
+You'll also probably want to download the python addon that helps you make humanoid rigs quickly:
+https://github.com/Squashwell/bepuik_tools
