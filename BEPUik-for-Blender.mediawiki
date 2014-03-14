@@ -9,11 +9,11 @@ https://github.com/Squashwell/bepuik_tools
 
 Quick and dirty control info:
 New controls in pose mode: (only activates when a bepuik bone has a BEPUik Control constraint on it)
-Shift D - modify position rigidity 
-Shift Alt D - modify orientation rigidity
-Shift Ctrl D - set position/orientation rigidity
-Shift Control Alt D - set hard rigidity 
-Alt D - remove all control rigidity
+* Shift D - modify position rigidity 
+* Shift Alt D - modify orientation rigidity
+* Shift Ctrl D - set position/orientation rigidity
+* Shift Control Alt D - set hard rigidity 
+* Alt D - remove all control rigidity
 
 We're in the process of moving everything to github.  Old info can be found on our (now deprecated) google code repository:
 [https://code.google.com/p/bepuik/]
