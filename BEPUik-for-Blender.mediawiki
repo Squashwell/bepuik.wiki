@@ -1,0 +1,10 @@
+We're in the process of moving everything to github.  Old info can be found on our (now deprecated) google code repository:
+[https://code.google.com/p/bepuik/]
+
+Note that there are two branches in this repo:
+* master (official blender git repo)
+* bepuik (the bepuik feature branch)
+
+
+BEPUik brings full body inverse kinematics to the open source 3D software, Blender.
+
